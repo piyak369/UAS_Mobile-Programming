@@ -75,7 +75,7 @@ Data milik pengguna (favorit, keranjang, profil, riwayat pesanan, dan pengaturan
 ## 📂 Struktur Proyek
 
 ```
-katalog/
+UAS_Mobile-Programming/
 ├── android/
 ├── lib/
 │   ├── main.dart                        # titik masuk, tema, halaman utama (katalog)
@@ -96,7 +96,9 @@ katalog/
 │       ├── profile_page.dart            # profil pembeli
 │       ├── orders_page.dart             # riwayat pesanan
 │       ├── receipt_page.dart            # struk pembelian
-│       └── app_drawer.dart              # menu samping
+│       ├── app_drawer.dart              # menu samping
+│       ├── main_shell.dart              # percobaan navigasi bawah (tidak dipakai)
+│       └── product_page.dart            # percobaan halaman utama navigasi bawah (tidak dipakai)
 ├── test/
 ├── README.md
 ├── pubspec.yaml
@@ -107,6 +109,7 @@ Keterangan:
 
 - `android/` — konfigurasi dan berkas pendukung platform Android.
 - `lib/` — kode sumber utama aplikasi Flutter, dikelompokkan menjadi `models`, `services`, dan `pages`.
+- `lib/pages/main_shell.dart` dan `lib/pages/product_page.dart` — sisa percobaan antarmuka dengan navigasi bawah. Keduanya tidak dipanggil dari `main.dart`; halaman utama yang aktif adalah `ProductPage` di `main.dart`.
 - `test/` — berkas pengujian aplikasi.
 - `README.md` — dokumentasi proyek.
 - `pubspec.yaml` — konfigurasi proyek dan dependensi.
@@ -126,13 +129,13 @@ Sebelum menjalankan aplikasi, pastikan perangkat pengembangan sudah memiliki:
 1. Clone repository:
 
    ```bash
-   git clone https://github.com/piyak369/<nama-repository>.git
+   git clone https://github.com/piyak369/UAS_Mobile-Programming.git
    ```
 
 2. Masuk ke direktori proyek:
 
    ```bash
-   cd <nama-repository>
+   cd UAS_Mobile-Programming
    ```
 
 3. Unduh dependensi:
@@ -216,7 +219,7 @@ Daftar lengkap skenario beserta hasilnya ada pada laporan.
 
 ## 🖼️ Tangkapan Layar
 
-_Tambahkan tangkapan layar di sini: halaman utama, detail produk, Favorites, Cart, Profile, Receipt, My Orders, dan notifikasi._
+Tangkapan layar halaman utama, detail produk, Favorites, Cart, Profile, Receipt, My Orders, dan notifikasi tersedia pada laporan UAS (Bab II, subbab 2.2.4).
 
 ## 🎯 Tujuan Pembelajaran
 
@@ -237,7 +240,7 @@ Proyek ini bertujuan untuk menerapkan konsep pengembangan aplikasi mobile menggu
 
 - **Nama:** Tria Nur Hidayah
 - **NIM:** 240605110250
-- **Kelas:** Mobile Programming Praktikum A/Mobile Programming C
+- **Kelas:** Mobile Programming Praktikum A / Kelas C
 - **Program Studi:** Teknik Informatika
 - **Fakultas:** Sains dan Teknologi
 - **Perguruan Tinggi:** UIN Maulana Malik Ibrahim Malang
